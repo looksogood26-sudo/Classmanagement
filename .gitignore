@@ -1,0 +1,18 @@
+# 설치하면 다시 생기는 파일
+node_modules/
+
+# 학생 정보가 담기는 파일 (공개 금지)
+data/
+uploads/
+*.db
+*.db-shm
+*.db-wal
+*.xlsx
+*.xls
+*.csv
+*backup*.json
+
+# 비밀 설정 / 로그
+.env
+.env.*
+*.log

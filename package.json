@@ -1,0 +1,16 @@
+{
+  "name": "class-management",
+  "version": "1.0.0",
+  "description": "우리 반 학급 경제 & 게이미피케이션 웹앱",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "multer": "^1.4.5-lts.2",
+    "xlsx": "^0.18.5"
+  }
+}
